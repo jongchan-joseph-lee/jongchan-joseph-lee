@@ -1,7 +1,5 @@
 <!-- README.md는 README.template.md에서 매일 자동으로 만들어집니다. 내용은 README.template.md를 고치세요 (나이 · 경력은 자동 계산). -->
-<a href="https://jongchan-joseph-lee.github.io/blog/">
-  <img src="banner.jpg" alt="Watkins Marine Mammal Sound Database 실제 녹음 스펙트로그램과 신호별 dur90, f50, fpeak, BW−3dB 주석" width="100%">
-</a>
+<img src="banner.jpg" alt="Watkins Marine Mammal Sound Database 실제 녹음 스펙트로그램과 신호별 dur90, f50, fpeak, BW−3dB 주석" width="100%">
 
 <h1 align="center">이종찬 Jongchan Lee</h1>
 
@@ -12,7 +10,6 @@
 </p>
 
 <p align="center">
-  <a href="https://jongchan-joseph-lee.github.io/blog/"><img src="assets/btn_web.svg" height="30" alt="Website"></a>
   <a href="https://scholar.google.co.kr/citations?hl=ko&user=EeDTB8AAAAAJ"><img src="assets/btn_scholar.svg" height="30" alt="Google Scholar"></a>
   <a href="https://www.researchgate.net/profile/Jongchan-Lee-11"><img src="assets/btn_paper.svg" height="30" alt="ResearchGate"></a>
   <a href="https://www.linkedin.com/in/jongchan-lee-143047230/"><img src="assets/btn_career.svg" height="30" alt="LinkedIn"></a>
@@ -69,28 +66,6 @@
 </table>
 
 <p align="center"><sub>Python · Julia · MATLAB · Java · Cython · PyTorch</sub></p>
-
-### Side Projects (사이드 프로젝트)
-
-<table>
-  <tr>
-    <td align="center" width="33%" valign="top">
-      <a href="https://github.com/jongchan-joseph-lee/marine-mammal-classifier-benchmark"><img src="assets/pam.svg" width="56" height="56" alt="수동음향 프로젝트"></a><br>
-      <b>Marine Mammal Sound Classification Benchmark</b><br>
-      <sub>AST · VGGish · EfficientNet-B3<br>PyTorch · Transformers · scikit-learn</sub>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <a href="https://github.com/jongchan-joseph-lee/sss-mine-detection-benchmark"><img src="assets/sss.svg" width="56" height="56" alt="측면주사 소나 프로젝트"></a><br>
-      <b>Side-Scan Sonar Mine Detection Benchmark</b><br>
-      <sub>YOLOv8 · RT-DETR · DINOv2<br>PyTorch · Ultralytics · scikit-learn</sub>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <a href="https://github.com/jongchan-joseph-lee/SAS_signal_processing"><img src="assets/sas.svg" width="56" height="56" alt="합성개구 소나 프로젝트"></a><br>
-      <b>SAS Imaging & Autofocus Benchmark</b><br>
-      <sub>Backprojection · GPGA · Deep autofocus<br>NumPy · SciPy · Numba · PyTorch</sub>
-    </td>
-  </tr>
-</table>
 
 ### Work Projects (실무 프로젝트)
 
